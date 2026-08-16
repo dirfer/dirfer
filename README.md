@@ -18,7 +18,7 @@
 
 ᅠᅠᅠᅠᅠᅠᅠᅠStardew Valley :; Deep Rock Galactic :; Barotrauma :; Minecraft :; Terraria :; Lololoshka :; CFMOT
 
-ᅠᅠᅠᅠᅠᅠᅠᅠᅠᅠᅠᅠᅠᅠᅠᅠNaruto :; Demon Slayer :; Chainsaw-man :; Jujutsu Kaisen :; Attack on Titan :; TADC
+ᅠᅠᅠᅠᅠᅠᅠᅠᅠᅠᅠMineshield :; Naruto :; Demon Slayer :; Chainsaw-man :; Jujutsu Kaisen :; Attack on Titan :; TADC
 
 **my love list :;**
 
