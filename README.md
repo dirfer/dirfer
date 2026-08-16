@@ -1,6 +1,6 @@
 # about-me
 <p>
-  <img src="https://github.com/user-attachments/assets/b4bf70da-87c2-4ae6-89e9-73b72bd2edb8">
+  <img src="https://github.com/user-attachments/assets/9e62c71d-75ed-475a-84de-6aa05543aba9">
 
   **my typology :;**
   
