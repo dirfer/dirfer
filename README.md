@@ -4,18 +4,22 @@
 
   **my typology :;**
   
-MBTI :; INTP : Jung :; IT(N) : Enneagram :; so6w5 : Tritype :; so6so1sp4 : Subtype :; so > sp > sx : Psychosophy :; LVEF  :
+ᅠMBTI :; INTP : Jung :; IT(N) : Enneagram :; so6w5 : Tritype :; so6so1sp4 : Subtype :; so > sp > sx : Psychosophy :; LVEF  :
   
-ᅠᅠᅠᅠᅠᅠᅠᅠᅠᅠᅠSocionics :; LII : Big Five :; [R]/L/uaI : Temperament :; melancholic : True colors :; green + gold :
+ᅠᅠᅠᅠᅠᅠᅠᅠᅠᅠᅠᅠSocionics :; LII : Big Five :; [R]/L/uaI : Temperament :; melancholic : True colors :; green + gold :
 
-ᅠᅠᅠᅠᅠᅠᅠᅠᅠᅠᅠᅠᅠᅠᅠᅠᅠᅠᅠᅠᅠSolar system :; moon =(S)+(N) : Motives :; |M|CtIDeG : Gammi :; As-Vi-Ih :
+ᅠᅠᅠᅠᅠᅠᅠᅠᅠᅠᅠᅠᅠᅠᅠᅠᅠᅠᅠᅠᅠᅠSolar system :; moon =(S)+(N) : Motives :; |M|CtIDeG : Gammi :; As-Vi-Ih :
   </p>
 
 
 **my fandoms :;**
 
-Genshin Impact :; Honkai: Star Rail :; Undertale :; Deltarune :; Don't Starve :; Slime Rancher :; Rimworld :
+ᅠᅠGenshin Impact :; Honkai: Star Rail :; Undertale :; Deltarune :; Don't Starve :; Slime Rancher :; Rimworld :
 
-ᅠᅠᅠᅠᅠᅠStardew Valley :; Deep Rock Galactic :; Barotrauma :; Minecraft :; Terraria :; Lololoshka :; CFMOT
+ᅠᅠᅠᅠᅠᅠᅠᅠStardew Valley :; Deep Rock Galactic :; Barotrauma :; Minecraft :; Terraria :; Lololoshka :; CFMOT
 
-ᅠᅠᅠᅠᅠᅠᅠᅠᅠᅠᅠᅠᅠᅠNaruto :; Demon Slayer :; Chainsaw-man :; Jujutsu Kaisen :; Attack on Titan :; TADC
+ᅠᅠᅠᅠᅠᅠᅠᅠᅠᅠᅠᅠᅠᅠᅠᅠNaruto :; Demon Slayer :; Chainsaw-man :; Jujutsu Kaisen :; Attack on Titan :; TADC
+
+**my love list :;**
+
+@ алиса :; @ полина @ мила :; @ юля :; @ риска :; @ женя :; @ ёнари :; @ дина :; @ лера :; :; @ нави :; @ ренча :
