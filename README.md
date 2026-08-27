@@ -16,9 +16,9 @@
 
 ᅠᅠGenshin Impact :; Honkai: Star Rail :; Undertale :; Deltarune :; Don't Starve :; Slime Rancher :; Rimworld :
 
-ᅠᅠᅠᅠᅠᅠᅠᅠStardew Valley :; Deep Rock Galactic :; Barotrauma :; Minecraft :; Terraria :; Lololoshka :; CFMOT
+ᅠᅠᅠᅠᅠᅠᅠᅠStardew Valley :; Valorant :; Deep Rock Galactic :; Barotrauma :; Minecraft :; Terraria :; Lololoshka :; CFMOT
 
-ᅠᅠᅠᅠᅠᅠᅠᅠᅠᅠᅠMineshield :; Naruto :; Demon Slayer :; Chainsaw-man :; Jujutsu Kaisen :; Attack on Titan :; TADC
+ᅠᅠᅠᅠᅠᅠᅠᅠᅠᅠᅠMineshield :; Naruto :; Gay furries :; Demon Slayer :; Chainsaw-man :; Jujutsu Kaisen :; Attack on Titan :; TADC
 
 **my love list :;**
 
