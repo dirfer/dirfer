@@ -4,7 +4,7 @@
 
   **my typology :;**
   
-ᅠMBTI :; INTP : Jung :; IT(N) : Enneagram :; so6w5 : Tritype :; so69sp4 : Subtype :; so > sp > sx : Psychosophy :; LVEF  :
+ᅠMBTI :; INTP : Jung :; IT(N) : Enneagram :; so6w5 : Tritype :; so61sp4 : Subtype :; so > sp > sx : Psychosophy :; LVEF  :
   
 ᅠᅠᅠᅠᅠᅠᅠᅠᅠᅠᅠᅠSocionics :; LII : Big Five :; [R]/L/uaI : Temperament :; melancholic : True colors :; green + gold :
 
